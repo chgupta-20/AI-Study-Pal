@@ -1,0 +1,28 @@
+subject,question,difficulty
+Python,what keyword is used to define a function in python?,easy
+Python,which data type is used to store a sequence of characters in python?,easy
+Python,how do you create a comment in python code?,easy
+Python,what is the difference between a list and a tuple in python?,medium
+Python,how does a list comprehension work in python?,medium
+Python,explain how python decorators modify the behavior of a function.,hard
+Machine Learning,what is the difference between supervised and unsupervised learning?,easy
+Machine Learning,what does the train-test split do in a machine learning workflow?,easy
+Machine Learning,what is overfitting and how can you prevent it?,medium
+Machine Learning,how does tf-idf differ from a simple countvectorizer?,medium
+Machine Learning,explain the bias-variance tradeoff in predictive modeling.,hard
+Machine Learning,how does l2 regularization affect the weights in logistic regression?,hard
+Data Science,which python library is most commonly used for manipulating tabular data?,easy
+Data Science,why is it important to remove duplicate rows during data cleaning?,easy
+Data Science,how do you handle missing numerical values in a dataset?,medium
+Data Science,what is the purpose of exploratory data analysis before modeling?,medium
+Data Science,explain how principal component analysis reduces dimensionality.,hard
+Mathematics,what is a vector in linear algebra?,easy
+Mathematics,how do you calculate the dot product of two vectors?,medium
+Mathematics,what do eigenvalues and eigenvectors represent in a linear transformation?,hard
+Web Development,what does html stand for in web development?,easy
+Web Development,what is the difference between a get and a post request in flask?,medium
+Web Development,how does a flask route render an html template with dynamic data?,medium
+Web Development,explain how restful api authentication works using jwt tokens.,hard
+Python,explain the difference between shallow copy and deep copy in python.,medium
+Machine Learning,compare precision and recall and explain when each metric matters more.,medium
+Data Structures,explain how a priority queue is implemented using a binary heap.,medium

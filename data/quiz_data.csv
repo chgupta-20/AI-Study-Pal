@@ -1,0 +1,25 @@
+subject,question,difficulty
+Python,What keyword is used to define a function in Python?,easy
+Python,Which data type is used to store a sequence of characters in Python?,easy
+Python,How do you create a comment in Python code?,easy
+Python,What is the difference between a list and a tuple in Python?,medium
+Python,How does a list comprehension work in Python?,medium
+Python,Explain how Python decorators modify the behavior of a function.,hard
+Machine Learning,What is the difference between supervised and unsupervised learning?,easy
+Machine Learning,What does the train-test split do in a machine learning workflow?,easy
+Machine Learning,What is overfitting and how can you prevent it?,medium
+Machine Learning,How does TF-IDF differ from a simple CountVectorizer?,medium
+Machine Learning,Explain the bias-variance tradeoff in predictive modeling.,hard
+Machine Learning,How does L2 regularization affect the weights in logistic regression?,hard
+Data Science,Which Python library is most commonly used for manipulating tabular data?,easy
+Data Science,Why is it important to remove duplicate rows during data cleaning?,easy
+Data Science,How do you handle missing numerical values in a dataset?,medium
+Data Science,What is the purpose of exploratory data analysis before modeling?,medium
+Data Science,Explain how Principal Component Analysis reduces dimensionality.,hard
+Mathematics,What is a vector in linear algebra?,easy
+Mathematics,How do you calculate the dot product of two vectors?,medium
+Mathematics,What do eigenvalues and eigenvectors represent in a linear transformation?,hard
+Web Development,What does HTML stand for in web development?,easy
+Web Development,What is the difference between a GET and a POST request in Flask?,medium
+Web Development,How does a Flask route render an HTML template with dynamic data?,medium
+Web Development,Explain how RESTful API authentication works using JWT tokens.,hard
